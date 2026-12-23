@@ -1,1 +1,157 @@
  
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", serif;
+    background-color: white;
+    padding: 8px;
+}
+
+ 
+.page {
+    width: 96%;
+    height: 370px;
+    border: 1px solid black;
+    margin: 0 auto;
+}
+
+ 
+.navbar {
+    width: 100%;
+    height: 36px;
+    background-color: #222222;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 12px;
+}
+ 
+.logo {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+ 
+.links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+}
+
+ 
+.actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.actions a {
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+}
+ 
+#menu {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+ 
+.content {
+    display: block;
+    color: black;
+}
+
+.content h2 {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.content p {
+    font-size: 11px;
+}
+
+ 
+@media screen and (max-width: 768px) {
+
+    .page {
+        width: 100%;
+        height: 445px;
+    }
+
+    .navbar {
+        height: 60px;
+        padding: 0 20px;
+        position: relative;
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .hamburger {
+        display: block;
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .actions {
+        gap: 20px;
+    }
+
+    .actions a {
+        font-size: 16px;
+        font-weight: bold;
+    }
+
+    .links {
+        display: none;
+        width: calc(100% + 40px);
+        position: absolute;
+        top: 60px;
+        left: -20px;
+
+        background-color: #333333;
+
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        gap: 20px;
+        padding: 24px 0;
+    }
+
+    .links a {
+        font-size: 16px;
+    }
+
+    #menu:checked ~ .links {
+        display: flex;
+    }
+
+    .content {
+        display: none;
+    }
+}
